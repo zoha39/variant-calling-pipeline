@@ -1,0 +1,5 @@
+Position,Reference,Sample,Mutation,SampleName
+17,C,T,C>T,sample.fasta
+17,C,T,C>T,sample1.fasta
+21,C,A,C>A,sample2.fasta
+13,C,A,C>A,sample3.fasta
